@@ -13,6 +13,10 @@ A production-grade CLI-based background job queue system with worker processes, 
 - ✅ Graceful worker shutdown
 - ✅ CLI interface with comprehensive commands
 
+## 📹 Demo & Video
+
+[Output Demo](https://drive.google.com/file/d/1w8ww3nXsLXJRMKA8ENe4n2MYbXx5KL0I/view?usp=sharing)
+
 ## Quick Start
 
 ### Installation
